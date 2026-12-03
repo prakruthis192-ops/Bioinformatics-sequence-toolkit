@@ -10,8 +10,8 @@ A collection of foundational Python scripts written from scratch to perform core
 ## Planned & Completed Scripts
 
 ### Sequence Manipulation & Composition
-* [x] '01_nucleotide_counter.py' - Parses a FASTA file and counts total 'A', 'C', 'G' and 'T' bases.
-* [x] '02_dna_to_rna.py' - Transcribes a coding DNA sequence into mRNA (`T` to `U`).
+* [x] `01_nucleotide_counter.py` - Parses a FASTA file and counts total 'A', 'C', 'G' and 'T' bases.
+* [x] `02_dna_to_rna.py` - Transcribes a coding DNA sequence into mRNA (`T` to `U`).
 * [ ] `03_reverse_complement.py` — Generates the reverse complement of a DNA strand.
 * [ ] `04_gc_content.py` — Calculates GC percentage across FASTA records to compare sequence composition.
 * [ ] `05_rna_to_protein.py` — Translates an mRNA sequence into its corresponding amino acid chain using the standard codon table.
