@@ -1,7 +1,7 @@
 # Bioinformatics Sequence Toolkit
 
 ## Overview 
-A collection of foundational Python scripts written from scratch to perform core biological sequence analysis and population genetics calculations. Scripts are built using standard Python libraries and tested on real nucleotide sequences retrieved from NCBI (such as Human *HBB*, accession 'NM_OO518.5).
+A collection of foundational Python scripts written from scratch to perform core biological sequence analysis and population genetics calculations. Scripts are built using standard Python libraries and tested on real nucleotide sequences retrieved from NCBI (such as Human *HBB*, accession 'NM_000518.5).
 
 ## Directory Structure
 * 'data/' - Reference FASTA sequences downloaded from NCBI.
