@@ -14,7 +14,7 @@ A collection of foundational Python scripts written from scratch to perform core
 * [x] `02_dna_to_rna.py` - Transcribes a coding DNA sequence into mRNA (`T` to `U`).
 * [x] `03_reverse_complement.py` — Generates the reverse complement of a DNA strand.
 * [x] `04_gc_content.py` — Calculates GC percentage across FASTA records to compare sequence composition.
-* [ ] `05_rna_to_protein.py` — Translates an mRNA sequence into its corresponding amino acid chain using the standard codon table.
+* [x] `05_rna_to_protein.py` — Translates an mRNA sequence into its corresponding amino acid chain using the standard codon table.
 
 ### Mutation, Motifs & Sequence Graphs
 * [ ] `06_point_mutations.py` — Computes Hamming distance (point mutations) between two aligned sequences of equal length.
