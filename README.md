@@ -5,7 +5,7 @@ A collection of foundational Python scripts written from scratch to perform core
 
 ## Directory Structure
 * 'data/' - Reference FASTA sequences downloaded from NCBI.
-* 'scripts/ - Standalaone Python scripts for sequence manipulation, motif discovery, and inheritance modeling.
+* 'scripts/ - Standalone Python scripts for sequence manipulation, motif discovery, and inheritance modeling.
 
 ## Planned & Completed Scripts
 
