@@ -19,7 +19,7 @@ A collection of foundational Python scripts written from scratch to perform core
 ### Mutation, Motifs & Sequence Graphs
 * [x] `06_point_mutations.py` — Computes Hamming distance (point mutations) between two aligned sequences of equal length.
 * [x] `07_motif_finder.py` — Locates all starting positions of a target substring motif within a DNA sequence.
-* [ ] `08_consensus_profile.py` — Builds a base frequency profile matrix and consensus sequence from multiple aligned sequences.
+* [x] `08_consensus_profile.py` — Builds a base frequency profile matrix and consensus sequence from multiple aligned sequences.
 * [ ] `09_shared_motif.py` — Identifies the longest common shared motif across a collection of sequences.
 * [ ] `10_overlap_graphs.py` — Constructs a directed overlap graph ($O_k$) based on matching sequence prefixes and suffixes.
 
