@@ -25,7 +25,7 @@ A collection of foundational Python scripts written from scratch to perform core
 
 ### Population Dynamics & Mendelian Genetics
 * [x] `11_recurrence_growth.py` — Models population growth using recurrence relations.
-* [ ] `12_mortal_population.py` — Simulates population growth incorporating fixed lifespan constraints.
+* [x] `12_mortal_population.py` — Simulates population growth incorporating fixed lifespan constraints.
 * [ ] `13_mendelian_probability.py` — Calculates the probability of dominant phenotype inheritance given genotype counts.
 * [ ] `14_expected_offspring.py` — Estimates expected dominant-phenotype offspring across paired parental genotypes.
 
