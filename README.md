@@ -21,7 +21,7 @@ A collection of foundational Python scripts written from scratch to perform core
 * [x] `07_motif_finder.py` — Locates all starting positions of a target substring motif within a DNA sequence.
 * [x] `08_consensus_profile.py` — Builds a base frequency profile matrix and consensus sequence from multiple aligned sequences.
 * [x] `09_shared_motif.py` — Identifies the longest common shared motif across a collection of sequences.
-* [ ] `10_overlap_graphs.py` — Constructs a directed overlap graph ($O_k$) based on matching sequence prefixes and suffixes.
+* [x] `10_overlap_graphs.py` — Constructs a directed overlap graph ($O_k$) based on matching sequence prefixes and suffixes.
 
 ### Population Dynamics & Mendelian Genetics
 * [ ] `11_recurrence_growth.py` — Models population growth using recurrence relations.
