@@ -24,7 +24,7 @@ A collection of foundational Python scripts written from scratch to perform core
 * [x] `10_overlap_graphs.py` — Constructs a directed overlap graph ($O_k$) based on matching sequence prefixes and suffixes.
 
 ### Population Dynamics & Mendelian Genetics
-* [ ] `11_recurrence_growth.py` — Models population growth using recurrence relations.
+* [x] `11_recurrence_growth.py` — Models population growth using recurrence relations.
 * [ ] `12_mortal_population.py` — Simulates population growth incorporating fixed lifespan constraints.
 * [ ] `13_mendelian_probability.py` — Calculates the probability of dominant phenotype inheritance given genotype counts.
 * [ ] `14_expected_offspring.py` — Estimates expected dominant-phenotype offspring across paired parental genotypes.
